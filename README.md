@@ -20,5 +20,5 @@ Open http://localhost:8000.
 
 ## Contributors
 
-- [Rugved Rajesh Chandekar](https://rugved.me/) ([@Rugvedrc](https://github.com/Rugvedrc))
+- [Rugved Chandekar](https://rugved.me/) ([@Rugvedrc](https://github.com/Rugvedrc))
 - Aditya Magar
